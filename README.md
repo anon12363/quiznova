@@ -1,2 +1,2 @@
 # quiznova
-QuizNova - Free daily quizzes, brain games and fun knowledge challenges.
+QuizMintly - Free daily quizzes, brain games and fun knowledge challenges.

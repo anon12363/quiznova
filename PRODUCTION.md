@@ -1,7 +1,7 @@
 # Production launch checklist
 
 - Select a commercial-use static host and verify its terms, HTTPS, bandwidth and pricing before purchase.
-- Choose and verify domain availability and trademark risks. No purchase yet.
+- Choose and verify domain availability and trademark risks. quizmintly.com registered; trademark review pending.
 - Deploy a preview, test all quizzes and games on mobile and desktop, and run accessibility and performance checks.
 - Replace GitHub Pages canonical, Open Graph and sitemap URLs with the final domain. Add a root robots.txt referencing the final sitemap.
 - Verify the domain in Google Search Console and submit the sitemap.
